@@ -43,7 +43,7 @@ Custom Logic: Implemented a specific post-forecast adjustment to account for the
 
 Clone the repository:
 
-git clone [https://github.com/yourusername/zomato-analysis.git](https://github.com/yourusername/zomato-analysis.git)
+git clone https://github.com/Shayon27/Zomato-Dashboard-Sales.git
 
 
 
